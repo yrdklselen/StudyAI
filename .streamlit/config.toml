@@ -1,0 +1,61 @@
+# Royal Blue theme of StudyAI.
+# The same palette is listed in design.py, which adds the few styles that are not
+# possible here. test_design.py checks that both files use the same colors.
+
+[client]
+toolbarMode = "viewer"  # Hide the Deploy button and other developer options.
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F5F7FA"
+secondaryBackgroundColor = "#F5F7FA"
+textColor = "#111827"
+borderColor = "#E2E8F0"
+linkColor = "#1D4ED8"
+baseRadius = "0.5rem"
+buttonRadius = "0.375rem"
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+
+# Fonts installed with Windows. Other systems use their own standard font.
+font = "'Segoe UI Variable Text', 'Segoe UI', system-ui, sans-serif"
+headingFont = "'Segoe UI Variable Display', 'Segoe UI', system-ui, sans-serif"
+# Sizes and weights of the headings from level 1 to 6. AI answers use level 2.
+headingFontSizes = ["2.25rem", "1.4rem", "1.15rem", "1rem", "1rem", "0.9rem"]
+headingFontWeights = [650, 600, 600, 600, 600, 600]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 600
+
+codeBackgroundColor = "#F5F7FA"
+codeTextColor = "#172554"
+dataframeBorderColor = "#E2E8F0"
+dataframeHeaderBackgroundColor = "#EFF6FF"
+dataframeHeaderTextColor = "#172554"
+
+# Colors of information boxes and badges.
+blueColor = "#2563EB"
+blueBackgroundColor = "#EFF6FF"
+blueTextColor = "#1D4ED8"
+grayColor = "#64748B"
+grayBackgroundColor = "#E2E8F0"
+grayTextColor = "#172554"
+chartCategoricalColors = ["#2563EB", "#172554", "#64748B"]
+
+[theme.sidebar]
+backgroundColor = "#172554"
+secondaryBackgroundColor = "#1E3A8A"
+textColor = "#FFFFFF"
+borderColor = "#2E4583"
+primaryColor = "#2563EB"
+paddingTop = "0rem"
+headingFontSizes = ["1.5rem", "1.2rem", "1rem", "1rem", "1rem", "1rem"]
+# Darker boxes for the API status, with readable text on navy.
+blueBackgroundColor = "#1E3A8A"
+blueTextColor = "#DBEAFE"
+greenBackgroundColor = "#14402F"
+greenTextColor = "#A7F3D0"
+yellowBackgroundColor = "#463A12"
+yellowTextColor = "#FDE68A"
+redBackgroundColor = "#4C1D24"
+redTextColor = "#FECACA"
